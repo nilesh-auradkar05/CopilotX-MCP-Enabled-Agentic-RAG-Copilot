@@ -6,11 +6,13 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "anthropic>=0.84.0",
-    "faiss-cpu>=1.13.2",
+    "faiss-gpu-cu12>=1.14.1.post1",
+    "fastmcp>=3.1.1",
     "ipykernel>=7.2.0",
     "langchain-text-splitters>=1.1.1",
     "notebook>=7.5.5",
     "openai>=2.28.0",
+    "presidio-analyzer>=2.2.362",
     "python-dotenv>=1.2.2",
     "sentence-transformers>=5.3.0",
 ]
